@@ -1,6 +1,6 @@
 package com.serilum.passiveshield.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.passiveshield.util.Reference;
 
 import java.util.Arrays;

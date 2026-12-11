@@ -1,6 +1,6 @@
 package com.serilum.passiveshield.events;
 
-import com.natamus.collective.services.Services;
+import com.serilum.collective.services.Services;
 import com.serilum.passiveshield.config.ConfigHandler;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;

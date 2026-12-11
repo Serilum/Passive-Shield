@@ -1,7 +1,7 @@
 package com.serilum.passiveshield;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.passiveshield.forge.config.IntegrateForgeConfig;
 import com.serilum.passiveshield.forge.events.ForgeClientEvent;
 import com.serilum.passiveshield.forge.events.ForgeServerEvent;

@@ -1,8 +1,8 @@
 package com.serilum.passiveshield;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveEntityEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveEntityEvents;
 import com.serilum.passiveshield.events.ServerEvent;
 import com.serilum.passiveshield.util.Reference;
 import net.fabricmc.api.ModInitializer;
